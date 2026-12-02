@@ -1,0 +1,9 @@
+cohort	sample	technology	mode	caller	fp	germline	artefact	pct_germline
+COLO829	COLO829-ONT	ONT	paired	severus	24	2	22	8.33
+COLO829	COLO829-ONT-TO	ONT	tumor_only	severus	368	283	85	76.90
+COLO829	COLO829-PB	PacBio	paired	severus	25	0	25	0.00
+COLO829	COLO829-PB-TO	PacBio	tumor_only	severus	221	178	43	80.54
+HG008	HG008-ONT	ONT	paired	severus	117	0	117	0.00
+HG008	HG008-ONT-TO	ONT	tumor_only	severus	431	319	112	74.01
+HG008	HG008-PB	PacBio	paired	severus	30	0	30	0.00
+HG008	HG008-PB-TO	PacBio	tumor_only	severus	164	126	38	76.83
